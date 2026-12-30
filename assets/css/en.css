@@ -1,0 +1,48 @@
+/* LIMAS English site — 영문판에만 있는 것.
+   화면의 기본은 limas.co.kr 의 CSS 묶음(assets/css/*.css)이 그린다.
+   여기에는 실물에 없는 요소(옵션 글 목록, About 아랫글, 프로젝트 상세, 404)만 둔다.
+   색·크기는 실물 CSS 의 변수(--limas-*)와 rem 규칙을 그대로 쓴다. */
+
+/* 검색 자리: 글자만 빼고 자리(높이)는 남겨 옆 메뉴 위치가 실물과 같게 한다 */
+.en-placeholder { visibility: hidden; }
+
+/* 제품 상세 — 옵션을 고르는 칸 대신 글 목록 */
+.en-option-list li { margin-bottom: 0; }
+
+/* About — 사진·첫 문장 아래에 잇는 글 */
+.en-about { padding-top: 15rem; max-width: 96rem; }
+.en-about-title { font-size: 4rem; line-height: 1.2; }
+.en-about-subtitle { padding-top: 1rem; }
+.en-about-text { padding-top: 6rem; }
+.en-about-heading { padding-top: 10rem; padding-bottom: 3rem; }
+.en-about-item { padding-bottom: 4rem; }
+.en-about-item-title { color: #fff; }
+.en-about-link a, .en-link { color: var(--limas-green); }
+.en-about-heading + .en-about-text { padding-top: 0; }
+@media (max-width: 768px) {
+	.en-about { padding-top: 8rem; }
+	.en-about-title { font-size: 2.2rem; }
+	.en-about-text { padding-top: 4rem; }
+	.en-about-heading { padding-top: 6rem; padding-bottom: 2rem; }
+	.en-about-item { padding-bottom: 3rem; }
+}
+
+/* 프로젝트 상세 — 제품 상세와 같은 좌우 반분 틀. 왼쪽 사진은 전부 보인다 */
+.page-product-detail .en-show-all .xans-product-addimage ul li,
+.page-product-detail .image-swiper.en-show-all .swiper-wrapper .swiper-slide { display: block !important; }
+.en-project-detail #prdDetail.en-project-body { margin-top: 0; }
+.en-project-meta { margin-top: 6rem; color: var(--limas-beige); }
+@media (max-width: 768px) {
+	.en-project-meta { margin-top: 4rem; }
+}
+
+/* 404 */
+.en-notfound-title { font-size: 4rem; line-height: 1.2; padding-bottom: 4rem; }
+@media (max-width: 768px) {
+	.en-notfound-title { font-size: 2.2rem; padding-top: 5rem; }
+}
+
+/* 푸터 오른쪽 칸의 영문 줄(사업자등록번호 등)이 중간에서 끊기지 않게 */
+@media (min-width: 769px) {
+	footer .en-nowrap { white-space: nowrap; }
+}
