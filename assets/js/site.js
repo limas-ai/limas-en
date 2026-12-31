@@ -62,7 +62,6 @@
       $('html').removeClass('fixed');
       $('.image-magnifier').removeClass('active');
     });
-    $('.spec').hide();
   }
 
   /* ---- Resource: 줄을 누르면 내려받기 주소가 펼쳐진다 (실물 게시판과 같은 동작) ---- */
